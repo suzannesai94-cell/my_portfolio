@@ -1,2 +1,2 @@
 # my_portfolio
-i am fresher data analyst
+I am fresher Digital Marketer
